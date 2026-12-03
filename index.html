@@ -418,7 +418,17 @@
       opacity: 0.7;
       transition: opacity 0.2s;
     }
+    .nav-link { white-space: nowrap; }
     .nav-link:hover { opacity: 1; }
+    #navbar > a { flex-shrink: 0; }
+    #navbar .font-display { white-space: nowrap; }
+    #navbar .nav-cluster { gap: clamp(0.5rem, 0.8vw, 2rem); }
+    #navbar .desktop-cta { flex-shrink: 0; }
+    @media (max-width: 1199px) {
+      #navbar .nav-cluster,
+      #navbar .desktop-cta { display: none !important; }
+      #navbar #menu-btn { display: flex !important; }
+    }
 
     /* ── Mobile menu ── */
     #mobile-menu {
@@ -576,17 +586,18 @@
   </a>
 
   <!-- Desktop nav -->
-  <div class="hidden md:flex items-center gap-8">
+  <div class="nav-cluster hidden md:flex items-center gap-8">
     <a href="#mission" class="nav-link">Mission</a>
     <a href="#services" class="nav-link">What We Do</a>
     <a href="#booking" class="nav-link">Book a Session</a>
     <a href="#speaking" class="nav-link">Speaking</a>
     <a href="#values" class="nav-link">Our Commitments</a>
     <a href="#community" class="nav-link">Community</a>
+    <a href="/resources" class="nav-link">Resources</a>
     <a href="#partner" class="nav-link">Partner</a>
   </div>
 
-  <div class="hidden md:flex items-center gap-4">
+  <div class="desktop-cta hidden md:flex items-center gap-4">
     <a href="#connect" class="btn-primary text-xs py-3 px-6"><span>Stay Connected</span></a>
   </div>
 
@@ -609,6 +620,7 @@
   <a class="mobile-nav-link" href="#speaking" onclick="toggleMenu()">Speaking</a>
   <a class="mobile-nav-link" href="#values" onclick="toggleMenu()">Our Commitments</a>
   <a class="mobile-nav-link" href="#community" onclick="toggleMenu()">Community</a>
+  <a class="mobile-nav-link" href="/resources" onclick="toggleMenu()">Resources</a>
   <a class="mobile-nav-link" href="#partner" onclick="toggleMenu()">Partner</a>
   <a class="mobile-nav-link" href="#connect" onclick="toggleMenu()">Stay Connected</a>
 </div>
@@ -1293,6 +1305,7 @@
           <a href="#services" class="block text-sm font-light hover:text-white transition-colors" style="color:rgba(250,248,244,0.45);">How We Serve</a>
           <a href="#values" class="block text-sm font-light hover:text-white transition-colors" style="color:rgba(250,248,244,0.45);">Our Commitments</a>
           <a href="#community" class="block text-sm font-light hover:text-white transition-colors" style="color:rgba(250,248,244,0.45);">Community</a>
+          <a href="/resources" class="block text-sm font-light hover:text-white transition-colors" style="color:rgba(250,248,244,0.45);">Resources</a>
           <a href="#speaking" class="block text-sm font-light hover:text-white transition-colors" style="color:rgba(250,248,244,0.45);">Speaking Requests</a>
           <a
             href="https://www.zeffy.com/embed/donation-form/donate-to-sacred-calling?modal=true"

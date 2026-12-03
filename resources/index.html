@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resources — Sacred Calling</title>
+  <meta name="description" content="Articles and study notes from Dr. Bryan Davenport, including How to Become Better Encouragers and the Signs of Life series." />
+  <link rel="canonical" href="https://sacredcalling.org/resources" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sacredcalling.org/resources" />
+  <meta property="og:title" content="Resources — Sacred Calling" />
+  <meta property="og:description" content="Articles and study notes from Dr. Bryan Davenport." />
+  <meta property="og:site_name" content="Sacred Calling" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold: #A8904A;
+      --gold-light: #C9B06B;
+      --navy: #1C2B3A;
+      --sand: #FAF8F4;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "DM Sans", sans-serif;
+      background: var(--sand);
+      color: var(--navy);
+    }
+    a { color: inherit; }
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 1.25rem 2rem;
+      background: rgba(250, 248, 244, 0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(168, 144, 74, 0.15);
+      box-shadow: 0 2px 24px rgba(28, 43, 58, 0.06);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      flex: none;
+    }
+    .cross-mark {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      position: relative;
+    }
+    .cross-mark::before,
+    .cross-mark::after {
+      content: "";
+      position: absolute;
+      background: var(--gold);
+      border-radius: 1px;
+    }
+    .cross-mark::before { width: 2px; height: 100%; left: 50%; top: 0; transform: translateX(-50%); }
+    .cross-mark::after { width: 100%; height: 2px; top: 35%; left: 0; }
+    .brand-name {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 300;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      font-size: 15px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+    }
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      opacity: 0.7;
+      white-space: nowrap;
+    }
+    .nav-links a:hover { opacity: 1; }
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      background: var(--navy);
+      color: var(--sand);
+      padding: 0.75rem 1.5rem;
+      border-radius: 2px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      flex: none;
+    }
+    .btn-primary:hover { background: #8C7A3D; }
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 0;
+      padding: 0.5rem;
+      cursor: pointer;
+    }
+    .menu-btn span {
+      display: block;
+      width: 1.5rem;
+      height: 2px;
+      background: var(--navy);
+      margin: 5px 0;
+    }
+    .menu-btn span:last-child { width: 1rem; }
+    #mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: var(--sand);
+      z-index: 200;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1.6rem;
+    }
+    #mobile-menu.open { display: flex; }
+    .mobile-nav-link {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 32px;
+      font-weight: 300;
+      text-decoration: none;
+    }
+    .mobile-nav-link:hover { color: var(--gold); }
+    .close-menu {
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+      background: none;
+      border: 0;
+      color: var(--navy);
+      cursor: pointer;
+    }
+    main {
+      width: min(44rem, calc(100% - 3rem));
+      margin: 0 auto;
+      padding: 8.5rem 0 5.5rem;
+    }
+    .eyebrow {
+      margin: 0 0 1rem;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    h1 {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 300;
+      font-size: clamp(3.2rem, 7vw, 4.8rem);
+      line-height: 0.95;
+    }
+    .lede {
+      margin: 1.25rem 0 0;
+      font-size: 1.05rem;
+      font-weight: 300;
+      line-height: 1.6;
+      color: rgba(28, 43, 58, 0.75);
+    }
+    section { margin-top: 3.25rem; }
+    h2 {
+      margin: 0 0 1rem;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      font-size: 2rem;
+    }
+    .card {
+      display: block;
+      text-decoration: none;
+      background: #fff;
+      border: 1px solid rgba(232, 223, 208, 0.9);
+      border-radius: 4px;
+      padding: 1.6rem 1.7rem 1.45rem;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.35s ease, box-shadow 0.35s ease;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold), #3D5442);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 48px rgba(28, 43, 58, 0.1);
+    }
+    .card:hover::before { transform: scaleX(1); }
+    .card h3 {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      font-size: 1.85rem;
+      line-height: 1.15;
+    }
+    .card p {
+      margin: 0.45rem 0 0;
+      font-size: 0.98rem;
+      font-weight: 400;
+      color: rgba(28, 43, 58, 0.72);
+    }
+    a:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+    footer {
+      background: var(--navy);
+      color: rgba(250, 248, 244, 0.5);
+      padding: 4rem 2rem;
+    }
+    .footer-grid {
+      width: min(80rem, 100%);
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 3rem;
+    }
+    footer h2 {
+      margin: 0 0 1.1rem;
+      font-family: "DM Sans", sans-serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(201, 176, 107, 0.7);
+    }
+    footer .brand-name { color: var(--sand); font-size: 14px; }
+    footer .cross-mark::before,
+    footer .cross-mark::after { background: var(--gold-light); }
+    footer p, footer a { font-size: 0.875rem; font-weight: 300; line-height: 1.6; }
+    footer .fine { font-size: 0.75rem; color: rgba(250, 248, 244, 0.3); }
+    .footer-links { display: flex; flex-direction: column; gap: 0.75rem; }
+    .footer-links a { text-decoration: none; color: rgba(250, 248, 244, 0.45); }
+    .footer-links a:hover { color: #fff; }
+    .footer-base {
+      width: min(80rem, 100%);
+      margin: 2rem auto 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(201, 176, 107, 0.2);
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 12px;
+      font-weight: 300;
+      color: rgba(250, 248, 244, 0.25);
+    }
+    @media (max-width: 1199px) {
+      .nav-links a:not(.btn-primary) { display: none; }
+      .menu-btn { display: block; }
+      .btn-primary { display: none; }
+    }
+    @media (max-width: 768px) {
+      .nav { padding: 1.1rem 1.15rem; }
+      main { width: min(44rem, calc(100% - 2.3rem)); padding-top: 7rem; }
+      .footer-grid, .footer-base { grid-template-columns: 1fr; display: grid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav" id="navbar">
+    <a class="brand" href="/">
+      <span class="cross-mark" aria-hidden="true"></span>
+      <span class="brand-name">Sacred Calling</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="/#mission">Mission</a>
+      <a href="/#services">What We Do</a>
+      <a href="/#booking">Book a Session</a>
+      <a href="/#speaking">Speaking</a>
+      <a href="/#values">Our Commitments</a>
+      <a href="/#community">Community</a>
+      <a href="/resources">Resources</a>
+      <a href="/#partner">Partner</a>
+    </nav>
+    <a class="btn-primary" href="/#connect">Stay Connected</a>
+    <button class="menu-btn" type="button" onclick="toggleMenu()" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div id="mobile-menu">
+    <button class="close-menu" type="button" onclick="toggleMenu()" aria-label="Close menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <a class="mobile-nav-link" href="/#mission" onclick="toggleMenu()">Mission</a>
+    <a class="mobile-nav-link" href="/#services" onclick="toggleMenu()">What We Do</a>
+    <a class="mobile-nav-link" href="/#booking" onclick="toggleMenu()">Book a Session</a>
+    <a class="mobile-nav-link" href="/#speaking" onclick="toggleMenu()">Speaking</a>
+    <a class="mobile-nav-link" href="/#values" onclick="toggleMenu()">Our Commitments</a>
+    <a class="mobile-nav-link" href="/#community" onclick="toggleMenu()">Community</a>
+    <a class="mobile-nav-link" href="/resources" onclick="toggleMenu()">Resources</a>
+    <a class="mobile-nav-link" href="/#partner" onclick="toggleMenu()">Partner</a>
+    <a class="mobile-nav-link" href="/#connect" onclick="toggleMenu()">Stay Connected</a>
+  </div>
+
+  <main>
+    <p class="eyebrow">Sacred Calling</p>
+    <h1>Resources</h1>
+    <p class="lede">Writing and study notes from Dr. Bryan Davenport.</p>
+
+    <section aria-labelledby="articles-heading">
+      <h2 id="articles-heading">Articles</h2>
+      <a class="card" href="/articles/better-encouragers/">
+        <h3>How to Become Better Encouragers</h3>
+        <p>By Dr. Bryan Davenport</p>
+      </a>
+    </section>
+
+    <section aria-labelledby="studies-heading">
+      <h2 id="studies-heading">Studies</h2>
+      <a class="card" href="/signs-of-life">
+        <h3>Signs of Life</h3>
+        <p>Seven sessions from John</p>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/" style="margin-bottom:1.25rem;">
+          <span class="cross-mark" aria-hidden="true"></span>
+          <span class="brand-name">Sacred Calling</span>
+        </a>
+        <p>A Christian nonprofit initiative devoted to strengthening Christian leaders through spiritual formation, coaching, biblical care, and Christ-centered community.</p>
+        <p class="fine">Vancouver, WA · Est. 2025</p>
+      </div>
+      <div>
+        <h2>Ministry</h2>
+        <div class="footer-links">
+          <a href="/#mission">Our Mission</a>
+          <a href="/#services">How We Serve</a>
+          <a href="/#values">Our Commitments</a>
+          <a href="/#community">Community</a>
+          <a href="/resources">Resources</a>
+          <a href="/#speaking">Speaking Requests</a>
+          <a href="https://www.zeffy.com/embed/donation-form/donate-to-sacred-calling?modal=true" target="_blank" rel="noopener" zeffy-form-link="https://www.zeffy.com/embed/donation-form/donate-to-sacred-calling?modal=true">Financial Support</a>
+        </div>
+      </div>
+      <div>
+        <h2>Connect</h2>
+        <a href="mailto:contact@sacredcalling.org" style="text-decoration:none;color:rgba(250,248,244,0.45);">contact@sacredcalling.org</a>
+        <p class="fine" style="margin-top:0.75rem;">Sacred Calling is a federally recognized 501(c)(3) nonprofit organization. Contributions are tax-deductible to the extent permitted by law.</p>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Sacred Calling · 501(c)(3) Nonprofit Organization · All Rights Reserved</span>
+    </div>
+  </footer>
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobile-menu').classList.toggle('open');
+    }
+  </script>
+  <script src="https://zeffy-scripts.s3.ca-central-1.amazonaws.com/embed-form-script.min.js"></script>
+</body>
+</html>
