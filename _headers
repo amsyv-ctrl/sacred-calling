@@ -1,0 +1,13 @@
+# Unlisted Signs of Life notes. These rules do not apply to any other path.
+/signs-of-life
+  X-Robots-Tag: noindex
+/signs-of-life/
+  X-Robots-Tag: noindex
+/signs-of-life/index.html
+  X-Robots-Tag: noindex
+/signs-of-life/*.pdf
+  Content-Type: application/pdf
+  X-Robots-Tag: noindex
+/signs-of-life/signs-of-life-study-notes.zip
+  Content-Type: application/zip
+  X-Robots-Tag: noindex

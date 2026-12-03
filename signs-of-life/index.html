@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signs of Life — Sacred Calling</title>
+  <meta name="description" content="Study notes from Dr. Bryan Davenport on the seven signs in the Gospel of John, from the Signs of Life series." />
+  <meta name="robots" content="noindex" />
+  <link rel="canonical" href="https://sacredcalling.org/signs-of-life" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sacredcalling.org/signs-of-life" />
+  <meta property="og:title" content="Signs of Life — Sacred Calling" />
+  <meta property="og:description" content="Study notes from Dr. Bryan Davenport on the seven signs in the Gospel of John." />
+  <meta property="og:site_name" content="Sacred Calling" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --gold: #A8904A;
+      --gold-light: #C9B06B;
+      --navy: #1C2B3A;
+      --sand: #FAF8F4;
+      --sand-2: #F0EBE1;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "DM Sans", sans-serif;
+      background:
+        radial-gradient(ellipse 70% 45% at 80% 0%, rgba(168, 144, 74, 0.08), transparent 60%),
+        var(--sand);
+      color: var(--navy);
+    }
+
+    a { color: inherit; }
+
+    .skip {
+      position: absolute;
+      left: 1rem;
+      top: -4rem;
+      background: var(--navy);
+      color: var(--sand);
+      padding: 0.6rem 1rem;
+      z-index: 10;
+    }
+    .skip:focus { top: 1rem; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.35rem 1.5rem;
+      border-bottom: 1px solid rgba(168, 144, 74, 0.18);
+      background: rgba(250, 248, 244, 0.92);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .cross-mark {
+      display: inline-block;
+      width: 16px;
+      height: 16px;
+      position: relative;
+      flex: none;
+    }
+    .cross-mark::before,
+    .cross-mark::after {
+      content: "";
+      position: absolute;
+      background: var(--gold);
+      border-radius: 1px;
+    }
+    .cross-mark::before {
+      width: 2px;
+      height: 100%;
+      left: 50%;
+      top: 0;
+      transform: translateX(-50%);
+    }
+    .cross-mark::after {
+      width: 100%;
+      height: 2px;
+      top: 35%;
+      left: 0;
+    }
+
+    .brand-name {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 300;
+      font-size: 15px;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .home-link {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-decoration: none;
+      opacity: 0.7;
+    }
+    .home-link:hover { opacity: 1; }
+
+    main {
+      width: min(44rem, calc(100% - 3rem));
+      margin: 0 auto;
+      padding: 4.5rem 0 5rem;
+    }
+
+    .eyebrow {
+      margin: 0 0 1.25rem;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 300;
+      font-size: clamp(3.4rem, 8vw, 5.5rem);
+      line-height: 0.92;
+      letter-spacing: -0.01em;
+    }
+
+    h1 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+
+    .byline {
+      margin: 1.5rem 0 0;
+      font-size: 1.05rem;
+      font-weight: 300;
+      line-height: 1.6;
+      color: rgba(28, 43, 58, 0.78);
+    }
+
+    .letter {
+      margin: 2.5rem 0 0;
+      padding: 0 0 0 1.5rem;
+      border: 0;
+      border-left: 2px solid var(--gold);
+      font-size: 1.0625rem;
+      font-weight: 400;
+      line-height: 1.75;
+    }
+
+    .letter p { margin: 0; }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-top: 2.25rem;
+    }
+
+    .btn-primary,
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 0.85rem 1.6rem;
+      border-radius: 2px;
+      font-family: "DM Sans", sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: background 0.3s ease, color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: var(--sand);
+    }
+    .btn-primary:hover {
+      background: var(--gold);
+      color: var(--sand);
+    }
+
+    .btn-ghost {
+      border: 1px solid rgba(28, 43, 58, 0.3);
+      color: var(--navy);
+    }
+    .btn-ghost:hover {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: var(--sand);
+    }
+
+    .sessions {
+      margin-top: 4rem;
+    }
+
+    .sessions h2 {
+      margin: 0 0 0.35rem;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 400;
+      font-size: 2.15rem;
+    }
+
+    .sessions-note {
+      margin: 0 0 0.5rem;
+      font-size: 0.95rem;
+      font-weight: 300;
+      color: rgba(28, 43, 58, 0.72);
+    }
+
+    .session-list {
+      list-style: none;
+      margin: 1.25rem 0 0;
+      padding: 0;
+    }
+
+    .session {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.35rem 1.25rem;
+      padding: 1.45rem 0;
+      border-top: 1px solid rgba(168, 144, 74, 0.28);
+    }
+    .session:last-child {
+      border-bottom: 1px solid rgba(168, 144, 74, 0.28);
+    }
+
+    .num {
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 300;
+      font-size: 1.85rem;
+      line-height: 1;
+      color: var(--gold-light);
+      padding-top: 0.15rem;
+    }
+
+    .session h3 {
+      margin: 0;
+      font-family: "Cormorant Garamond", serif;
+      font-weight: 500;
+      font-size: 1.7rem;
+      line-height: 1.15;
+    }
+
+    .scripture {
+      margin: 0.3rem 0 0;
+      font-size: 0.92rem;
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      color: rgba(28, 43, 58, 0.72);
+    }
+
+    .session-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.85rem 1.4rem;
+      margin-top: 0.85rem;
+    }
+
+    .session-links a {
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(168, 144, 74, 0.7);
+      padding-bottom: 0.12rem;
+    }
+    .session-links a:hover {
+      color: var(--gold);
+      border-bottom-color: var(--gold);
+    }
+
+    a:focus-visible,
+    .btn-primary:focus-visible,
+    .btn-ghost:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    footer {
+      background: var(--navy);
+      color: rgba(250, 248, 244, 0.55);
+      padding: 2.5rem 1.5rem;
+    }
+
+    .footer-inner {
+      width: min(44rem, 100%);
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1.5rem;
+    }
+
+    footer .brand-name { color: var(--sand); font-size: 14px; }
+    footer .cross-mark::before,
+    footer .cross-mark::after { background: var(--gold-light); }
+
+    footer p {
+      margin: 0;
+      font-size: 12px;
+      font-weight: 300;
+      letter-spacing: 0.04em;
+    }
+
+    @media (max-width: 640px) {
+      .topbar { padding: 1.1rem 1.15rem; }
+      main { width: min(44rem, calc(100% - 2.3rem)); padding-top: 3rem; }
+      .actions { flex-direction: column; }
+      .btn-primary, .btn-ghost { width: 100%; }
+      .home-link { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#sessions">Skip to sessions</a>
+
+  <header class="topbar">
+    <a class="brand" href="/">
+      <span class="cross-mark" aria-hidden="true"></span>
+      <span class="brand-name">Sacred Calling</span>
+    </a>
+    <a class="home-link" href="/">Home</a>
+  </header>
+
+  <main>
+    <p class="eyebrow">Study notes</p>
+    <h1>Signs of <em>Life</em></h1>
+    <p class="byline">Seven signs in the Gospel of John, from Dr. Bryan Davenport.</p>
+
+    <blockquote class="letter">
+      <p>Dear friends, thank you for your interest in and support of Sacred Calling. For your encouragement - and to use as you'd like - I would like to share some notes from the 7 Signs in the book of John, from a series called, "Signs of Life." I hope they will meet you and strengthen your faith. Grace to you, Dav</p>
+    </blockquote>
+
+    <div class="actions">
+      <a class="btn-primary" href="/signs-of-life/signs-of-life-study-notes.zip" download="signs-of-life-study-notes.zip" type="application/zip">Download all seven</a>
+      <a class="btn-ghost" href="https://www.youtube.com/playlist?list=PL9i95vxosH2RLghZzq9DCnu7-ERcYYLW7" target="_blank" rel="noopener noreferrer">Watch the full playlist</a>
+    </div>
+
+    <section class="sessions" id="sessions">
+      <h2>The seven sessions</h2>
+      <p class="sessions-note">Each session includes study notes and the message.</p>
+      <ol class="session-list">
+        <li class="session">
+          <span class="num">01</span>
+          <div>
+            <h3>Water Into Wine</h3>
+            <p class="scripture">John 2:1-11</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-1-water-into-wine.pdf" download="signs-of-life-session-1-water-into-wine.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 1, Water Into Wine">Download study notes (PDF)</a>
+              <a href="https://youtu.be/hC0mewA_2kU" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 1, Water Into Wine">Watch</a>
+            </div>
+          </div>
+        </li>
+        <li class="session">
+          <span class="num">02</span>
+          <div>
+            <h3>Keep Walking, He Is Working</h3>
+            <p class="scripture">John 4:43-54</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-2-keep-walking-he-is-working.pdf" download="signs-of-life-session-2-keep-walking-he-is-working.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 2, Keep Walking, He Is Working">Download study notes (PDF)</a>
+              <a href="https://youtu.be/vSnUc-UTOPM" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 2, Keep Walking, He Is Working">Watch</a>
+            </div>
+          </div>
+        </li>
+        <li class="session">
+          <span class="num">03</span>
+          <div>
+            <h3>Let Go of What Makes You Stop</h3>
+            <p class="scripture">John 5:1-18</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-3-let-go-of-what-makes-you-stop.pdf" download="signs-of-life-session-3-let-go-of-what-makes-you-stop.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 3, Let Go of What Makes You Stop">Download study notes (PDF)</a>
+              <a href="https://youtu.be/ieus3FVVAzs" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 3, Let Go of What Makes You Stop">Watch</a>
+            </div>
+          </div>
+        </li>
+        <li class="session">
+          <span class="num">04</span>
+          <div>
+            <h3>The Bread of Life</h3>
+            <p class="scripture">John 6:1-15 and 25-35</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-4-the-bread-of-life.pdf" download="signs-of-life-session-4-the-bread-of-life.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 4, The Bread of Life">Download study notes (PDF)</a>
+              <a href="https://youtu.be/xfbRGqOGTjU" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 4, The Bread of Life">Watch</a>
+            </div>
+          </div>
+        </li>
+        <li class="session">
+          <span class="num">05</span>
+          <div>
+            <h3>You Have Nothing to Fear</h3>
+            <p class="scripture">John 6:14-21</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-5-you-have-nothing-to-fear.pdf" download="signs-of-life-session-5-you-have-nothing-to-fear.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 5, You Have Nothing to Fear">Download study notes (PDF)</a>
+              <a href="https://youtu.be/OvJ4jRn1pBU" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 5, You Have Nothing to Fear">Watch</a>
+            </div>
+          </div>
+        </li>
+        <li class="session">
+          <span class="num">06</span>
+          <div>
+            <h3>Jesus Happened</h3>
+            <p class="scripture">John 9:1-11</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-6-jesus-happened.pdf" download="signs-of-life-session-6-jesus-happened.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 6, Jesus Happened">Download study notes (PDF)</a>
+              <a href="https://youtu.be/FHgwJn1GNjo" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 6, Jesus Happened">Watch</a>
+            </div>
+          </div>
+        </li>
+        <li class="session">
+          <span class="num">07</span>
+          <div>
+            <h3>Jesus Is Life</h3>
+            <p class="scripture">John 11:1-44</p>
+            <div class="session-links">
+              <a href="/signs-of-life/signs-of-life-session-7-jesus-is-life.pdf" download="signs-of-life-session-7-jesus-is-life.pdf" type="application/pdf" aria-label="Download study notes (PDF), Session 7, Jesus Is Life">Download study notes (PDF)</a>
+              <a href="https://youtu.be/016I3vpMSZM" target="_blank" rel="noopener noreferrer" aria-label="Watch Session 7, Jesus Is Life">Watch</a>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <a class="brand" href="/">
+        <span class="cross-mark" aria-hidden="true"></span>
+        <span class="brand-name">Sacred Calling</span>
+      </a>
+      <p>© 2026 Sacred Calling</p>
+    </div>
+  </footer>
+</body>
+</html>

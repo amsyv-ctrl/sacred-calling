@@ -116,6 +116,12 @@ The site has been deployed through Netlify in prior work. Before saying somethin
 
 Do not assume local `index.html` changes are deployed until they are committed/pushed/deployed.
 
+## Signs of Life study notes
+
+Unlisted page at `/signs-of-life`. It shares Dav's seven study-note PDFs and the YouTube messages for the Signs of Life series on the seven signs in John. The page is `noindex`, and it is not linked from the nav, the footer, or a sitemap. Leave it that way. Do not put a giving ask on that page.
+
+Files live in `signs-of-life/`: one PDF per session, plus `signs-of-life-study-notes.zip`.
+
 ## Current Open Questions
 
 - Review Zeffy's giving records, recurring-partner flow, receipts, and reporting.
