@@ -120,6 +120,7 @@ Do not assume local `index.html` changes are deployed until they are committed/p
 
 `/resources` is linked from the main nav and footer. It lists articles and studies.
 
+- Articles, newest first: `/articles/why-emphasize-healing/` — "Why Emphasize Healing," byline exactly "By Dr. Bryan Davenport." Dav's wording stays as written.
 - Articles: `/articles/better-encouragers/` — "How to Become Better Encouragers," byline exactly "By Dr. Bryan Davenport."
 - Studies: `/signs-of-life` — seven Signs of Life sessions from John.
 
